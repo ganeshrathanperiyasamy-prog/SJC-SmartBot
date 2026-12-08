@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SJC SmartBot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">✦ SJC SmartBot</div>
+      <button id="newChat" class="new-chat">＋ New chat</button>
+      <div class="side-note">Department of Computer Science<br>St. Joseph's College (Autonomous)</div>
+      <div class="side-bottom">Answers are based on the PDF documents added by the project administrator.</div>
+    </aside>
+    <main class="main">
+      <header>
+        <div><strong>SJC SmartBot</strong><small>Computer Science Department Assistant</small></div>
+        <select id="language" aria-label="Language">
+          <option value="en">English</option>
+          <option value="ta">தமிழ்</option>
+        </select>
+      </header>
+      <section id="messages" class="messages">
+        <div class="welcome">
+          <div class="spark">✦</div>
+          <h1>How can I help you?</h1>
+          <p>Ask questions about the Computer Science Department.</p>
+          <div class="suggestions">
+            <button>Who is the Head of the Department?</button>
+            <button>What programmes are offered?</button>
+            <button>What is the department vision?</button>
+            <button>Tell me about department activities.</button>
+          </div>
+        </div>
+      </section>
+      <form id="chatForm" class="composer">
+        <textarea id="question" rows="1" placeholder="Message SJC SmartBot..." required></textarea>
+        <button id="send" type="submit" aria-label="Send">➤</button>
+      </form>
+      <footer>SmartBot may only answer information available in the department documents.</footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
