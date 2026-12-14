@@ -1,0 +1,326 @@
+## DEPARTMENT OVERVIEW
+The Department of Computer Science at St. Joseph's College, Tiruchirappalli  began offering its B.Sc. program in 1983.
+in 1983 Started with the B.Sc. in Computer Science.
+in 1984 Added the MCA program, becoming the first arts and science college in India to offer MCA.
+in 2002 Introduced M.Phil. and Ph.D. programs, and became the first institution under Bharathidasan University to produce a Ph.D. in Computer Science.
+in 2007 Spun off the Department of Information Technology.
+Institutional Vision: To provide holistic, value-based higher education that nurtures intellectual growth, ethical standards, and social responsibility.
+Institutional Mission: To form men and women for others by imparting quality education, promoting innovative research, and bridging traditional values with modern technological advancements so graduates can excel globally while serving society.
+The Department of Computer Science at St. Joseph's College (Autonomous), Tiruchirappalli offers B.Sc. in Computer Science, M.Sc. in Computer Science, Master of Computer Applications (MCA), and Ph.D. in Computer Science programs.
+The Department of Computer Science at St. Joseph's College (Autonomous), Tiruchirappalli has approximately 500 to 650+ students and around 20 to 25 faculty members across its Shift I and Shift II streams
+
+## HOD
+The HOD of Computer Science is Dr. S. Britto Ramesh Kumar (Associate Professor).
+Qualification: M.Sc., M.Phil., Ph.D.
+Email: hod.cs@college.edu
+Phone: 04562-123456
+Dr. A. Kumar has 20 years of teaching experience in Artificial Intelligence and Data Mining.
+
+## FACULTY
+Dr. S. Britto Ramesh Kumar holds qualifications in MCA, MPhil, PhD (Faculty ID: 12FCS01). Email: brittorameshkumar_cs1@mail.sjctni.edu
+Dr. A. Aloysius holds qualifications in MSc, MPhil, PGDMPCH, SET, PhD (Faculty ID: 12FCS02). Email: aloysius_cs1@mail.sjctni.edu
+Dr. V. Jude Nirmal holds qualifications in MSc, MPhil, NET, SET, PhD (Faculty ID: 16FCS01). Email: judenirmal_cs1@mail.sjctni.edu
+Rev. Dr. S. Arul Oli SJ holds qualifications in MSc, PhD, MBA (Faculty ID: 17FCS01). Email: aruloli_cs1@mail.sjctni.edu
+Rev. Dr. S. Santiago SJ holds qualifications in MSc, SET, PhD (Faculty ID: 21FCS01). Email: santiago_cs1@mail.sjctni.edu
+Dr. A. Vimal Jerald holds qualifications in MCA, MPhil, MBA, MSc(Psy), PGDBI, NET, PhD (Faculty ID: 23FCS01). Email: vimaljerald_cs2@mail.sjctni.edu
+Dr. George Gabriel Richard Roy holds qualifications in MCA, MPhil, PhD (Faculty ID: 23FCS02). Email: georgegabrielrichardroy_it2@mail.sjctni.edu
+Dr. A. Angelpreethi holds qualifications in MCA, MPhil, SET, PhD (Faculty ID: 24FCS01). Email: angelpreethi_it2@mail.sjctni.edu
+Dr. G. Arockia Sahaya Sheela holds qualifications in MSc, MPhil, MBA, BEd, SET, PhD (Faculty ID: 24FCS02). Email: arockiasahayasheela_cs1@mail.sjctni.edu
+Dr. P. Joseph Charles holds qualifications in MSc, MPhil, PhD (Faculty ID: 24FCS03). Email: josephcharles_cs1@mail.sjctni.edu
+Dr. A. Jenifer Jothi Mary holds qualifications in MSc, BEd, MPhil, SET, PhD (Faculty ID: 25FCS01). Email: jeniferjothimary_cs1@mail.sjctni.edu
+Dr. K. Maheswaran holds qualifications in MCA, MPhil, MSc (Maths), SET, PhD (Faculty ID: 10TCS03). Email: maheswaran_cs1@mail.sjctni.edu
+Dr. J. Antony John Prabu holds qualifications in MCA, MCTS, MPhil, PhD (Faculty ID: 12TCS04). Email: antonyjohnprabu_cs2@mail.sjctni.edu
+Dr. S. Thulasi Bharathi holds qualifications in MSc, MPhil, NET-JRF, PhD (Faculty ID: 23CCS52). Email: thulasibharathi_it2@mail.sjctni.edu
+Dr. S. Sathyapriya holds qualifications in MSc, MPhil, PhD (Faculty ID: 23CCS53). Email: sathyapriya_cs2@mail.sjctni.edu
+Ms. M. Merla Agnes Mary holds qualifications in MSc, MPhil, NET (Faculty ID: 23ccs54). Email: merlaagnesmary_it2@mail.sjctni.edu
+Dr. K. Subash holds qualifications in MSc, MPhil, PhD (Faculty ID: 24ccs51). Email: subash_cs2@mail.sjctni.edu
+Ms. Sherine Dominick holds qualifications in MSc, MPhil, NET (Faculty ID: 25CCS51). Email: sherinedominick_cs1@mail.sjctni.edu
+Dr. M. Venkatesh Saravanakumar holds qualifications in MCA, MPhil, PhD (Faculty ID: 25CCS53). Email: venkateshsaravnakumarm_ss1@mail.sjctni.edu
+Ms. P. Lekka holds qualifications in MCA, NET (Faculty ID: 26CCS51). Email: lekka_cc1@mail.sjctni.edu
+Ms. I. Reshma Monica holds qualifications in MSc, BEd, NET (Faculty ID: 26CCS52). Email: reshmamonica_cs2@mail.sjctni.edu
+Dr. A. Janet Rajeswari holds qualifications in MSc, PhD (Faculty ID: 26CCS53). Email: janetrajeswari_cs2@mail.sjctni.edu
+
+## COURSES
+B.Sc Computer Science is a 3-year course with 6 semesters. Eligibility: 12th pass with Maths or Computer Science.
+MCA is a 2-year course with 4 semesters. Eligibility: any B.Sc in Computer Science or IT.
+Ph.D Computer Science is a research programme. Eligibility: M.Sc or M.Phil with 55 percent.
+
+## SUBJECTS
+B.Sc Semester 1: Programming in C, Digital Logic & Computer Fundamentals, Allied Mathematics I, General English I, Tamil / Language I.
+B.Sc Semester 2: Object Oriented Programming with C++, Data Structures, Allied Mathematics II, General English II, Tamil / Language II, Environmental Studies.
+B.Sc Semester 3: Java Programming, Database Management Systems (DBMS), Computer Organization & Architecture, Allied Physics / Statistics I, Skill Enhancement Course.
+B.Sc Semester 4: Operating Systems, Python Programming, Computer Networks, Allied Physics / Statistics II, Value Education.
+B.Sc Semester 5: Software Engineering, Web Technology (HTML, CSS, JS, PHP), Design and Analysis of Algorithms, Elective I (Data Mining / Cloud Computing).
+B.Sc Semester 6: Artificial Intelligence & Machine Learning, Mobile Application Development, Information & Cyber Security, Elective II (Internet of Things / Big Data), Major Project Work.
+M.Sc Semester 1: Advanced Java Programming, Advanced Data Structures and Algorithms, Relational Database Management Systems (RDBMS), Mathematical Foundations for Computer Science, Research Methodology.
+M.Sc Semester 2: Distributed Operating Systems, Python for Data Science, Compiler Design, Network Security & Cryptography, Elective I (Cloud Computing / Digital Image Processing).
+M.Sc Semester 3: Machine Learning, Big Data Analytics, Internet of Things (IoT), Web Services & Frameworks, Elective II (Deep Learning / Soft Computing).
+M.Sc Semester 4: Major Project Work & Viva-Voce, Comprehensive Examination.
+
+
+## TIMETABLE AND CALENDAR
+Shift I (Aided) class timings are 8:30 AM to 1:15 PM, Monday to Saturday.
+Shift II (Self-Financed) class timings are 1:45 PM to 6:30 PM, Monday to Saturday.
+The college follows a 6-day cycle using Day Orders A through F instead of fixed weekdays.
+Mid-Semester (CIA) tests are held in August/September for the odd semester and February for the even semester.
+Semester exams are held in November and April.
+Christmas / Winter holidays are from 23 December to 2 January.
+Pongal holidays are held in mid-January (around 14 January to 17 January).
+Summer vacation is from May to mid-June.
+
+## EVENTS AND ACHIEVEMENTS
+The Department of Computer Science was established in 1983 with the B.Sc. Computer Science programme.
+In 1984, SJC Trichy became the first Arts and Science college in India to introduce the MCA programme.
+The department is a recognized research center under Bharathidasan University offering M.Phil. and Ph.D. programmes.
+The department annually hosts state- and national-level technical symposiums like JOSEPHITE and AION featuring coding, debugging, and web design contests.
+The Computer Science Association regularly organizes intra-departmental technical quizzes, software exhibitions, and peer-learning sessions.
+The department conducts hands-on workshops, endowment lectures, and Faculty Development Programmes on Artificial Intelligence, Machine Learning, Cloud Computing, and Cyber Security.
+The department collaborates with IT training academies through formal MoUs to conduct coding bootcamps and industry-readiness drives.
+Students consistently secure campus placements in leading IT companies such as TCS, Infosys, Wipro, Cognizant, Accenture, and HCL.
+Students regularly win overall championships and top prizes in coding and debugging competitions at inter-collegiate symposiums across Tamil Nadu.
+The department operates under SJC Trichy's NAAC A++ accreditation, UGC Special Heritage Status, and DBT-STAR College support
+
+## LABS AND FACILITIES
+The department utilizes four dedicated computer labs with 190 systems at the Ehrhart Centre, alongside the Savariraj Computer Centre and the Jerome Centre for ICT.
+The labs are equipped with high-speed internet and essential development tools including Python, Java, C/C++, MySQL, Oracle, Linux, and web development environments.
+The college features the centralized Arrupe Library with extensive digital resources, 24/7 campus Wi-Fi, and separate residential hostels for students.
+The campus is situated right next to the Chathiram Bus Stand in Tiruchirappalli, providing easy public bus connectivity rather than requiring private college buses.
+
+## PLACEMENTS
+Companies that visited: TCS, Infosys, Wipro, Cognizant, HCL, Capgemini, Accenture, and Deloitte.
+The median salary package is 3.85 LPA for UG programmes and 4.60 LPA for PG programmes.
+Training: aptitude, soft skills, group discussions, resume writing, and mock interviews starting from the 5th semester.
+
+## ADMISSION AND FEES
+Apply online at admission.sjctni.edu or through the official website sjctni.edu.
+Applications typically open in May/June after 12th results, and the last date to apply is in June.
+Documents required: 10th and 12th mark sheets (plus UG mark sheets for PG), transfer certificate, community certificate, Aadhaar card, and passport-size photos.
+B.Sc. Computer Science fees are approximately 12,000 rupees per year (Aided) to 30,500 rupees per year (Self-Financed).
+M.Sc. Computer Science fees are approximately 12,000 to 33,000 rupees per year depending on the shift and specialization.
+Scholarships are available for SC/ST/BC/MBC students through Tamil Nadu State Government schemes as well as Jesuit Education Support (JES) merit-cum-means grants.
+
+## CONTACT
+Address: Department of Computer Science, St. Joseph's College (Autonomous), Teppakulam P.O., Tiruchirappalli - 620 002, Tamil Nadu.
+Phone: 0431-2700320, 0431-4226436.
+Email: college@mail.sjctni.edu
+Website: www.sjctni.edu
+Office hours: 8:30 AM to 5:00 PM (Monday to Friday) and 9:00 AM to 3:00 PM (Saturday).
+
+## COMMON QUESTIONS
+
+Department Overview & History
+
+Q: When was the Department of Computer Science established at SJC Trichy?
+A: The Department of Computer Science was established in 1983.
+Q: What was the first course offered by the Computer Science department at SJC?
+A: The department started with the B.Sc. Computer Science programme in 1983.
+Q: When was the MCA programme introduced at SJC Trichy?
+A: The MCA programme was introduced in 1984.
+Q: What is SJC Trichy's historic milestone in computer education?
+A: SJC Trichy was the first Arts and Science college in India to offer an MCA degree.
+Q: Which university is St. Joseph's College Trichy affiliated with?
+A: It is an autonomous college affiliated with Bharathidasan University, Tiruchirappalli.
+Q: What accreditation grade does SJC Trichy hold?
+A: SJC Trichy is accredited with an A++ grade by NAAC.
+Q: Does SJC Trichy have autonomous status?
+A: Yes, St. Joseph's College is an autonomous institution.
+Q: Is the Computer Science department recognized as a research center?
+A: Yes, it is an approved research department under Bharathidasan University.
+Q: What special recognitions support the college's science departments?
+A: The college holds UGC Special Heritage Status and DBT-STAR College grants.
+Q: Where is the Computer Science department located?
+A: It is located inside the St. Joseph's College campus near Chathiram Bus Stand in Tiruchirappalli.
+
+Courses & Academic Structure
+
+Q: What courses are offered by the Computer Science department at SJC?
+A: The department offers B.Sc. Computer Science, M.Sc. Computer Science, MCA, and Ph.D. programmes.
+Q: How long is the B.Sc. Computer Science course?
+A: The B.Sc. Computer Science programme is a 3-year course divided into 6 semesters.
+Q: How long is the M.Sc. Computer Science course?
+A: The M.Sc. Computer Science programme is a 2-year course divided into 4 semesters.
+Q: Does the department offer research programmes?
+A: Yes, the department offers full-time and part-time Ph.D. programmes in Computer Science.
+Q: Are courses offered in both Shift I and Shift II?
+A: Yes, programmes are offered across Shift I (Aided) and Shift II (Self-Financed).
+Q: What curriculum framework does the department follow?
+A: The department follows the autonomous Choice Based Credit System (CBCS).
+Q: What subjects are taught in B.Sc. Semester 1?
+A: Programming in C, Digital Logic and Computer Fundamentals, Allied Mathematics I, English I, and Tamil/Language I.
+Q: What subjects are taught in B.Sc. Semester 2?
+A: Object Oriented Programming with C++, Data Structures, Allied Mathematics II, English II, Tamil/Language II, and Environmental Studies.
+Q: What subjects are taught in B.Sc. Semester 3?
+A: Java Programming, Database Management Systems (DBMS), Computer Organization and Architecture, Allied Physics/Statistics I, and a Skill Enhancement Course.
+Q: What subjects are taught in B.Sc. Semester 4?
+A: Operating Systems, Python Programming, Computer Networks, Allied Physics/Statistics II, and Value Education.
+Q: What subjects are taught in B.Sc. Semester 5?
+A: Software Engineering, Web Technology, Design and Analysis of Algorithms, and Elective I (Data Mining or Cloud Computing).
+Q: What subjects are taught in B.Sc. Semester 6?
+A: Artificial Intelligence and Machine Learning, Mobile Application Development, Information and Cyber Security, Elective II, and Major Project Work.
+Q: What subjects are taught in M.Sc. Semester 1?
+A: Advanced Java Programming, Advanced Data Structures and Algorithms, RDBMS, Mathematical Foundations, and Research Methodology.
+Q: What subjects are taught in M.Sc. Semester 2?
+A: Distributed Operating Systems, Python for Data Science, Compiler Design, Network Security and Cryptography, and Elective I.
+Q: What subjects are taught in M.Sc. Semester 3?
+A: Machine Learning, Big Data Analytics, Internet of Things (IoT), Web Services and Frameworks, and Elective II.
+Q: What is included in M.Sc. Semester 4?
+A: M.Sc. Semester 4 consists of Major Project Work, Viva-Voce, and a Comprehensive Examination.
+Q: Is project work mandatory for final-year B.Sc. students?
+A: Yes, final-year B.Sc. students must complete a Major Project Work in Semester 6.
+Q: Are value education and environmental studies part of the B.Sc. syllabus?
+A: Yes, Environmental Studies and Value Education are mandatory parts of the undergraduate curriculum.
+
+Faculty Details
+
+Q: Who are some of the senior faculty members in the Computer Science department?
+A: Senior faculty members include Dr. S. Britto Ramesh Kumar, Dr. A. Aloysius, Dr. V. Jude Nirmal, Rev. Dr. S. Arul Oli SJ, and Rev. Dr. S. Santiago SJ.
+Q: How many Ph.D.-qualified faculty members are in the department list?
+A: Over 18 faculty members in the department hold Ph.D. degrees.
+Q: What is the email ID of Dr. S. Britto Ramesh Kumar?
+A: His email ID is brittorameshkumar_cs1@mail.sjctni.edu.
+Q: What is the email ID of Dr. A. Aloysius?
+A: His email ID is aloysius_cs1@mail.sjctni.edu.
+Q: What is the email ID of Dr. V. Jude Nirmal?
+A: His email ID is judenirmal_cs1@mail.sjctni.edu.
+Q: What are the qualifications of Rev. Dr. S. Arul Oli SJ?
+A: He holds MSc, PhD, and MBA degrees.
+Q: What is the email ID of Rev. Dr. S. Arul Oli SJ?
+A: His email ID is aruloli_cs1@mail.sjctni.edu.
+Q: What is the email ID of Rev. Dr. S. Santiago SJ?
+A: His email ID is santiago_cs1@mail.sjctni.edu.
+Q: What are the qualifications of Dr. A. Vimal Jerald?
+A: He holds MCA, MPhil, MBA, MSc(Psy), PGDBI, NET, and PhD qualifications.
+Q: What is the email ID of Dr. A. Vimal Jerald?
+A: His email ID is vimaljerald_cs2@mail.sjctni.edu.
+Q: Who is Dr. George Gabriel Richard Roy?
+A: He is a faculty member holding MCA, MPhil, and PhD degrees with email georgegabrielrichardroy_it2@mail.sjctni.edu.
+Q: What is the email ID of Dr. A. Angelpreethi?
+A: Her email ID is angelpreethi_it2@mail.sjctni.edu.
+Q: What is the email ID of Dr. G. Arockia Sahaya Sheela?
+A: Her email ID is arockiasahayasheela_cs1@mail.sjctni.edu.
+Q: What is the email ID of Dr. P. Joseph Charles?
+A: His email ID is josephcharles_cs1@mail.sjctni.edu.
+Q: What is the email ID of Dr. A. Jenifer Jothi Mary?
+A: Her email ID is jeniferjothimary_cs1@mail.sjctni.edu.
+Q: What is the email ID of Dr. K. Maheswaran?
+A: His email ID is maheswaran_cs1@mail.sjctni.edu.
+Q: What is the email ID of Dr. J. Antony John Prabu?
+A: His email ID is antonyjohnprabu_cs2@mail.sjctni.edu.
+Q: Who are the other Ph.D. faculty members in the department?
+A: They include Dr. S. Thulasi Bharathi, Dr. S. Sathyapriya, Dr. K. Subash, Dr. M. Venkatesh Saravanakumar, and Dr. A. Janet Rajeswari.
+Q: Who are the NET-qualified assistant professors in the department?
+A: They include Ms. M. Merla Agnes Mary, Ms. Sherine Dominick, Ms. P. Lekka, and Ms. I. Reshma Monica.
+
+Timings, Exams & Academic Calendar
+
+Q: What are the college timings for Shift I (Aided)?
+A: Shift I classes run from 8:30 AM to 1:15 PM, Monday to Saturday.
+Q: What are the college timings for Shift II (Self-Financed)?
+A: Shift II classes run from 1:45 PM to 6:30 PM, Monday to Saturday.
+Q: Is Saturday a working day at SJC Trichy?
+A: Yes, Saturday is a regular working day following the college's Day Order schedule.
+Q: How does the weekly timetable work at SJC Trichy?
+A: The college follows a 6-day cycle using Day Orders A through F instead of fixed weekdays.
+Q: When are the mid-semester internal tests held?
+A: Continuous Internal Assessment (CIA) tests are held in August/September for odd semesters and February for even semesters.
+Q: When are the end-semester exams held?
+A: Semester exams are held in November and April.
+Q: When are the Christmas holidays at SJC Trichy?
+A: Christmas and winter holidays run from 23 December to 2 January.
+Q: When are the Pongal holidays?
+A: Pongal holidays are held in mid-January, usually from 14 January to 17 January.
+Q: When is the summer vacation for students?
+A: Summer vacation runs from May to mid-June.
+
+Labs & Campus Facilities
+
+Q: How many computer systems are available in the department's main lab center?
+A: The department uses four dedicated labs with 190 computer systems at the Ehrhart Centre.
+Q: What other computer centers are available on campus for students?
+A: Students also have access to the Savariraj Computer Centre and the Jerome Centre for ICT.
+Q: What software and programming tools are installed in the labs?
+A: The labs have Python, Java, C/C++, MySQL, Oracle, Linux, and web development tools installed.
+Q: Do the computer labs have internet access?
+A: Yes, all computer labs are equipped with high-speed internet connectivity.
+Q: Is Wi-Fi available on the SJC Trichy campus?
+A: Yes, the campus provides 24/7 Wi-Fi access for students and faculty.
+Q: What is the name of the central library at SJC Trichy?
+A: The central library is called the Arrupe Library.
+Q: Does the library offer digital resources for Computer Science students?
+A: Yes, the Arrupe Library provides extensive e-books, e-journals, and digital databases.
+Q: Are hostel facilities available for students?
+A: Yes, SJC Trichy provides separate residential hostel facilities for students.
+Q: Does the college run private bus transport for day scholars?
+A: No, because the campus is right next to Chathiram Bus Stand, giving direct public bus access from across the city.
+
+Placements & Training
+
+Q: Which top IT companies visit SJC Trichy for placements?
+A: Companies that visit include TCS, Infosys, Wipro, Cognizant, HCL, Capgemini, Accenture, and Deloitte.
+Q: What is the median salary package for UG students at SJC Trichy?
+A: The median salary package for UG programmes is 3.85 LPA.
+Q: What is the median salary package for PG students at SJC Trichy?
+A: The median salary package for PG programmes is 4.60 LPA.
+Q: When does placement training start for students?
+A: Placement training begins in the 5th semester for undergraduate students.
+Q: What skills are covered during placement training?
+A: Training covers aptitude, soft skills, group discussions, resume writing, and mock interviews.
+Q: Does the college have a dedicated placement cell?
+A: Yes, SJC Trichy has an active Training and Placement Cell that coordinates campus recruitment drives.
+
+Events, Workshops & Achievements
+
+Q: What are the flagship technical symposiums hosted by the CS department?
+A: The department hosts state- and national-level symposiums such as JOSEPHITE and AION.
+Q: What competitions are held during the department symposiums?
+A: Events include coding contests, debugging challenges, technical quizzes, web design, and paper presentations.
+Q: Does the department have a student association?
+A: Yes, the Computer Science Association organizes intra-departmental competitions, software exhibitions, and peer-learning sessions.
+Q: What topics are covered in the department's workshops and seminars?
+A: Workshops and Faculty Development Programmes cover Artificial Intelligence, Machine Learning, Cloud Computing, and Cyber Security.
+Q: Does the department collaborate with external tech organizations?
+A: Yes, it signs MoUs with IT training academies to run coding bootcamps and industry-readiness drives.
+Q: Do SJC Computer Science students participate in inter-collegiate events?
+A: Yes, students regularly win overall championships and top prizes in coding and debugging contests across Tamil Nadu.
+
+Admissions & Fees
+
+Q: How can I apply for admission to SJC Trichy?
+A: You can apply online through the admission portal at admission.sjctni.edu or via sjctni.edu.
+Q: When do admissions typically open at SJC Trichy?
+A: Undergraduate applications typically open in May or June right after Class 12 results are announced.
+Q: What is the last date to apply for UG courses?
+A: The application deadline usually falls in June each year.
+Q: What is the eligibility for B.Sc. Computer Science?
+A: Candidates must have passed Class 12 (10+2) with Mathematics or Computer Science as one of the subjects.
+Q: What is the eligibility for M.Sc. Computer Science?
+A: Candidates must hold a B.Sc. degree in Computer Science, Information Technology, or BCA from a recognized university.
+Q: What documents are required during SJC admission?
+A: You need 10th and 12th mark sheets (plus UG mark sheets for PG), transfer certificate, community certificate, Aadhaar card, and passport-size photos.
+Q: What is the annual fee for B.Sc. Computer Science at SJC?
+A: B.Sc. Computer Science fees are approximately 12,000 rupees per year in Shift I (Aided) and 30,500 rupees per year in Shift II (Self-Financed).
+Q: What is the annual fee for M.Sc. Computer Science at SJC?
+A: M.Sc. Computer Science fees range from approximately 12,000 to 33,000 rupees per year depending on the shift and specialization.
+Q: Are scholarships available for Computer Science students?
+A: Yes, scholarships are available for SC, ST, BC, and MBC students through Tamil Nadu Government schemes.
+Q: Does SJC offer merit-based financial aid?
+A: Yes, the college provides Jesuit Education Support (JES) merit-cum-means grants for deserving students.
+
+Contact & Office Information
+
+Q: What is the official postal address of the department?
+A: Department of Computer Science, St. Joseph's College (Autonomous), Teppakulam P.O., Tiruchirappalli - 620 002, Tamil Nadu.
+Q: What are the contact phone numbers for St. Joseph's College Trichy?
+A: You can call 0431-2700320 or 0431-4226436.
+Q: What is the official email address of the college?
+A: The official email ID is college@mail.sjctni.edu.
+Q: What is the official website of SJC Trichy?
+A: The official website is www.sjctni.edu.
+Q: What are the administrative office hours on weekdays?
+A: Office hours are 8:30 AM to 5:00 PM from Monday to Friday.
+Q: What are the administrative office hours on Saturday?
+A: On Saturday, the office operates from 9:00 AM to 3:00 PM.
+Q: Which bus stand is closest to St. Joseph's College Trichy?
+A: Chathiram Bus Stand is located right next to the college campus.
+Q: Which railway station is closest to SJC Trichy?
+A: Tiruchirappalli Fort Railway Station is the closest station, while Tiruchirappalli Junction is about 4 km away

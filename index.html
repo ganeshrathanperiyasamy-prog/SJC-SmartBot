@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS Department Assistant</title>
+
+<style>
+:root {
+  --bg: white ;
+  --card: #ffffff;
+  --ink: #20242c;
+  --muted: #737b87;
+  --accent: #2563eb;
+  --accent-hover: #1d4ed8;
+  --bot: #ffffff;
+  --line: #e5e7eb;
+  --input: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: white ;
+    --card: #1c1f25;
+    --ink: #f5f5f5;
+    --muted: #a0a6b2;
+    --accent: #60a5fa;
+    --accent-hover: #3b82f6;
+    --bot: #222630;
+    --line: #333842;
+    --input: #1c1f25;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  max-width: 800px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--ink);
+  font: 15px/1.6 system-ui, sans-serif;
+}
+
+/* Header */
+
+header {
+  padding: 20px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+
+h1 {
+  font-size: 1.2rem;
+  font-weight: 650;
+  margin: 0;
+}
+
+header p {
+  color: var(--muted);
+  font-size: .85rem;
+  margin: 4px 0 0;
+}
+
+/* Chat */
+
+#chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.m {
+  max-width: 85%;
+  padding: 11px 15px;
+  border-radius: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.bot {
+  align-self: flex-start;
+  background: var(--bot);
+  border: 1px solid var(--line);
+}
+
+.me {
+  align-self: flex-end;
+  background: var(--accent);
+  color: white;
+  border-bottom-right-radius: 3px;
+}
+
+/* Quick Questions */
+
+#chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 20px;
+}
+
+#chips button {
+  background: var(--card);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-radius: 20px;
+  padding: 7px 13px;
+  font: inherit;
+  font-size: .82rem;
+  cursor: pointer;
+}
+
+#chips button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Suggested Questions */
+
+button.sug {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 9px 12px;
+  text-align: left;
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  font: inherit;
+  cursor: pointer;
+}
+
+button.sug:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Input */
+
+form {
+  display: flex;
+  gap: 9px;
+  padding: 14px 20px;
+  background: var(--card);
+  border-top: 1px solid var(--line);
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--input);
+  color: var(--ink);
+  font: inherit;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--accent);
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+/* Ask Button */
+
+button.b {
+  padding: 0 20px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.b:hover {
+  background: var(--accent-hover);
+}
+
+/* Scrollbar */
+
+#chat::-webkit-scrollbar {
+  width: 5px;
+}
+
+#chat::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 10px;
+}
+
+/* Focus */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  header {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.05rem;
+  }
+
+  #chat {
+    padding: 15px;
+  }
+
+  .m {
+    max-width: 92%;
+    font-size: .9rem;
+  }
+
+  #chips {
+    padding: 10px 14px;
+  }
+
+  form {
+    padding: 12px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+  }
+
+  button.b {
+    padding: 0 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Computer Science Department Assistant</h1>
+  <p>St. Joseph's College, Tiruchirappalli</p>
+</header>
+
+<div id="chat" aria-live="polite"></div>
+
+<div id="chips"></div>
+
+<form id="f">
+  <input
+    id="q"
+    placeholder="Ask about courses, faculty, fees..."
+    autocomplete="off"
+  >
+  <button class="b" type="submit">Ask</button>
+</form>
+
+<script>
+const DATA_FILE = "data.txt";
+const WORKER_URL = "";
+
+const STOP = new Set("a an the is are was were of in on at to for and or with what which who whom how when where do does did can i me my you your it its this that there their about tell give please any have has be by from as computer science department college sjc trichy tiruchirappalli st joseph cs sjctni hi hello hey okay ok thanks thank bot name names".split(" "));
+
+const SYN = {
+  head:"hod", hods:"hod", fees:"fee", cost:"fee",
+  price:"fee", teacher:"faculty", teachers:"faculty",
+  staff:"faculty", professor:"faculty", mail:"email",
+  subject:"subject", syllabus:"subject", company:"placement",
+  companies:"placement", job:"placement", salary:"package",
+  timing:"timing", time:"timing", hours:"timing",
+  long:"year", duration:"year", start:"begin",
+  introduc:"begin", establish:"begin", began:"begin",
+  begin:"begin", found:"begin"
+};
+
+let chunks = [], df = {};
+
+function tokens(s) {
+  s = s.toLowerCase()
+    .replace(/wi-?\s?fi/g, "wifi")
+    .replace(/\b([a-z])\.([a-z]+)\.?/g, "$1$2");
+
+  return s.replace(/[^a-z0-9 ]+/g," ")
+    .split(/\s+/)
+    .filter(w => (w.length > 1 || /\d/.test(w)) && !STOP.has(w))
+    .map(w => {
+      if (SYN[w]) w = SYN[w];
+      if (w.length > 5 && w.endsWith("ed")) w = w.slice(0,-2);
+      if (w.length > 3 && w.endsWith("s")) w = w.slice(0,-1);
+      return SYN[w] || w;
+    });
+}
+
+function parse(text) {
+  const out = [];
+  let section = "", q = null;
+
+  for (let line of text.split(/\r?\n/)) {
+    line = line.trim();
+    if (!line) continue;
+
+    if (line.startsWith("## ")) {
+      section = line.slice(3);
+      q = null;
+      continue;
+    }
+
+    if (line.startsWith("Q:")) {
+      q = line.slice(2).trim();
+      continue;
+    }
+
+    if (line.startsWith("A:") && q) {
+      out.push({
+        type:"qa",
+        q,
+        a:line.slice(2).trim()
+      });
+      q = null;
+      continue;
+    }
+
+    if (section && section !== "COMMON QUESTIONS" && line.length > 15) {
+      out.push({
+        type:"fact",
+        q:section,
+        a:line
+      });
+    }
+  }
+
+  return out;
+}
+
+function index(list) {
+  chunks = list.map(c => ({
+    ...c,
+    qt:new Set(tokens(c.q)),
+    at:new Set(tokens(c.a))
+  }));
+
+  df = {};
+
+  chunks.forEach(c =>
+    new Set([...c.qt, ...c.at]).forEach(t =>
+      df[t] = (df[t] || 0) + 1
+    )
+  );
+}
+
+function rank(query) {
+  const qt = [...new Set(tokens(query))];
+  if (!qt.length) return [];
+
+  const w = t =>
+    Math.log((chunks.length + 1) / ((df[t] || 0) + 1)) + 1;
+
+  const total = qt.reduce((s,t) => s + w(t), 0);
+  const list = [];
+
+  for (const c of chunks) {
+    let s = 0, hits = 0;
+
+    for (const t of qt) {
+      if (c.qt.has(t)) {
+        s += 2 * w(t);
+        hits++;
+      } else if (c.at.has(t)) {
+        s += w(t);
+        hits++;
+      }
+    }
+
+    if (!hits) continue;
+
+    s = (s / (2 * total)) /
+      (1 + 0.03 * c.qt.size) +
+      (c.type === "qa" ? 0.02 : 0);
+
+    list.push({c, score:s});
+  }
+
+  return list.sort((x,y) => y.score - x.score);
+}
+
+const GENERIC = new Set([
+  "faculty","member","list","all","show","email",
+  "qualification","dr","rev","ms","mr","mrs","sj",
+  "sjc","available","staff"
+]);
+
+function facultyList(query) {
+  const qt = tokens(query);
+
+  if (!qt.includes("faculty") || qt.includes("many"))
+    return null;
+
+  const people = chunks.filter(c =>
+    c.type === "fact" && c.q === "FACULTY"
+  );
+
+  if (!people.length) return null;
+
+  const known = new Set();
+  people.forEach(c => c.at.forEach(t => known.add(t)));
+
+  if (qt.some(t => !GENERIC.has(t) && known.has(t)))
+    return null;
+
+  const wantEmail = qt.includes("email");
+
+  const rows = people.map((c,i) => {
+    const m = c.a.match(/^(.+?) holds qualifications in (.+?) \(/);
+    const e = c.a.match(/Email: (\S+)/);
+
+    return (i+1) + ". " +
+      (m ? m[1] + " (" + m[2] + ")" : c.a) +
+      (wantEmail && e ? "\n   " + e[1] : "");
+  });
+
+  return {
+    text: "Faculty of the Computer Science department (" +
+      people.length + "):\n" + rows.join("\n")
+  };
+}
+
+/* UI */
+
+const chat = document.getElementById("chat");
+const input = document.getElementById("q");
+
+function add(text, who) {
+  const d = document.createElement("div");
+  d.className = "m " + who;
+  d.textContent = text;
+  chat.appendChild(d);
+  chat.scrollTop = chat.scrollHeight;
+  return d;
+}
+
+function suggest(items) {
+  const box = document.createElement("div");
+  box.className = "m bot";
+  box.append("I am not sure. Did you mean:");
+
+  items.forEach(q => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "sug";
+    b.textContent = q;
+    b.onclick = () => ask(q);
+    box.appendChild(b);
+  });
+
+  chat.appendChild(box);
+  chat.scrollTop = chat.scrollHeight;
+}
+
+const MIN_ANSWER = 0.38;
+const MIN_SUGGEST = 0.12;
+
+async function ask(text) {
+  text = text.trim();
+  if (!text) return;
+
+  add(text, "me");
+
+  const fl = facultyList(text);
+
+  if (fl) {
+    add(fl.text, "bot");
+    return;
+  }
+
+  const r = rank(text);
+  const top = r[0];
+
+  if (WORKER_URL && top && top.score >= MIN_SUGGEST) {
+    const wait = add("Thinking...", "bot");
+
+    try {
+      const context = r.slice(0,6).map(x =>
+        x.c.type === "qa"
+          ? "Q: " + x.c.q + "\nA: " + x.c.a
+          : x.c.a
+      ).join("\n");
+
+      const res = await fetch(WORKER_URL, {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:JSON.stringify({
+          question:text,
+          context
+        })
+      });
+
+      if (!res.ok) throw new Error("AI request failed");
+
+      const ai = (await res.json()).answer;
+
+      if (ai) {
+        wait.textContent = ai.trim() === "NOT_FOUND"
+          ? "I could not find that in the department information. Try asking about courses, subjects, faculty, fees, timings, placements or contact details."
+          : ai.trim();
+
+        return;
+      }
+    } catch (e) {
+      console.error(e);
+    }
+
+    wait.remove();
+  }
+
+  if (top && top.score >= MIN_ANSWER) {
+    add(top.c.a, "bot");
+    return;
+  }
+
+  const qs = [...new Set(
+    r.filter(x =>
+      x.c.type === "qa" && x.score >= MIN_SUGGEST
+    ).slice(0,3).map(x => x.c.q)
+  )];
+
+  if (qs.length) {
+    suggest(qs);
+    return;
+  }
+
+  add(
+    "I can only answer questions about the Computer Science department, such as courses, subjects, faculty, fees, timings, placements and contact details.",
+    "bot"
+  );
+}
+
+/* Form */
+
+document.getElementById("f").addEventListener("submit", e => {
+  e.preventDefault();
+  ask(input.value);
+  input.value = "";
+});
+
+/* Quick questions */
+
+[
+  "Who is the HOD?",
+  "Which courses does the department offer?",
+  "B.Sc fees",
+  "Shift timings",
+  "Placement companies",
+  "Contact details"
+].forEach(t => {
+  const b = document.createElement("button");
+  b.type = "button";
+  b.textContent = t;
+  b.onclick = () => ask(t);
+  document.getElementById("chips").appendChild(b);
+});
+
+/* Load knowledge base */
+
+fetch(DATA_FILE)
+  .then(r => {
+    if (!r.ok) throw new Error("File not found");
+    return r.text();
+  })
+  .then(t => {
+    index(parse(t));
+    add(
+      "Hello! I can answer questions about the Computer Science department. What would you like to know?",
+      "bot"
+    );
+  })
+  .catch(() => {
+    add(
+      "Could not load data.txt. Make sure it is in the same folder as index.html.",
+      "bot"
+    );
+  });
+</script>
+
+</body>
+</html>
